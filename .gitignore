@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Notas locales (no compartibles)
+notes.md
+TODO-personal.md
+*.local.md
+
+# Archivos temporales
+*.tmp
+*.log
